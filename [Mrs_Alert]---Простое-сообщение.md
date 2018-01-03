@@ -1,4 +1,5 @@
 ## [Mrs_Alert] - Простое сообщение [jphp]
+### [Итог]
 ![](https://s8.hostingkartinok.com/uploads/images/2018/01/da6c8d0b24e6eada528a508b4b2fd8b5.png)
 ## [Этап установки]
 1. Скачать сам класс [Mrs_Alert]
