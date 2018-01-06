@@ -10,7 +10,9 @@
 * Подключить классы [Mrs_UI] -> use app\MrsUI;
 * Пишем такую хрень -> `$ifpassword = new mrs_password();`
 * Установить пароль -> `$ifpassword->pass = 'Тут ваш пароль можно в sha256';`
-* Вызвать форму -> `$ifpassword->Mrs_password_show('Загаловак','Текст');`
+* Установить ограничение символов -> `$ifpassword->isKeyLose= true;`
+* Вызвать форму -> `$ifpassword->Mrs_password_show('Загаловак','Текст',true);`
+`Mrs_password_show($title,$text,$Animation_showing);`
 ## [Имиджи]
 ### [img_0]
 ![](https://s8.hostingkartinok.com/uploads/images/2018/01/2b4e58d302635042c7613c890c87087b.png)
